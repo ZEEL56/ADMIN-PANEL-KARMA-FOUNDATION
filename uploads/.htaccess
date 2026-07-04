@@ -1,0 +1,6 @@
+# Prevent any script execution inside the uploads folder (security)
+<FilesMatch "\.(php|php5|phtml|pl|py|cgi|sh)$">
+    Require all denied
+</FilesMatch>
+Options -ExecCGI
+AddHandler cgi-script .php .php5 .phtml .pl .py .cgi .sh
