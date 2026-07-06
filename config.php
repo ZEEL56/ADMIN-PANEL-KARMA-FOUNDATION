@@ -3,7 +3,7 @@
 // This is the admin panel's own configuration
 
 // Environment: 'local' or 'production'
-define('ADMIN_ENV', 'local');
+define('ADMIN_ENV', getenv('ADMIN_ENV') ?: 'local');
 
 // Database Configuration (shared with website)
 if (ADMIN_ENV === 'local') {
@@ -12,11 +12,11 @@ if (ADMIN_ENV === 'local') {
     define('DB_USER', 'root');
     define('DB_PASS', '');
 } else {
-    // Production credentials - update these on Hostinger
-    define('DB_HOST', 'localhost');
-    define('DB_NAME', 'u123456789_ngo');
-    define('DB_USER', 'u123456789_admin');
-    define('DB_PASS', 'CHANGE_ME');
+    // Production credentials - Render.com environment variables
+    define('DB_HOST', getenv('DB_HOST') ?: 'localhost');
+    define('DB_NAME', getenv('DB_NAME') ?: 'karma_ngo');
+    define('DB_USER', getenv('DB_USER') ?: 'root');
+    define('DB_PASS', getenv('DB_PASS') ?: '');
 }
 
 // Absolute filesystem path to the uploads folder (must be writable, chmod 755)

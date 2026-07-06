@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: karma-admin-panel
+    env: php
+    plan: free
+    buildCommand: composer install
+    startCommand: php -S 0.0.0.0:10000 -t .
+    envVars:
+      - key: DB_HOST
+        sync: false
+      - key: DB_NAME
+        sync: false
+      - key: DB_USER
+        sync: false
+      - key: DB_PASS
+        sync: false
+      - key: ADMIN_ENV
+        value: production

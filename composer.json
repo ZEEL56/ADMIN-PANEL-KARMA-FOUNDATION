@@ -1,0 +1,13 @@
+{
+    "name": "karma-foundation/admin-panel",
+    "description": "Admin panel for Karma Foundation website",
+    "type": "project",
+    "require": {
+        "php": ">=8.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Karma\\": "src/"
+        }
+    }
+}
