@@ -7,12 +7,12 @@ services:
     startCommand: php -S 0.0.0.0:10000 -t .
     envVars:
       - key: DB_HOST
-        sync: false
+        value: localhost
       - key: DB_NAME
-        sync: false
+        value: karma
       - key: DB_USER
-        sync: false
+        value: postgres
       - key: DB_PASS
-        sync: false
+        value: "8888"
       - key: ADMIN_ENV
         value: production
