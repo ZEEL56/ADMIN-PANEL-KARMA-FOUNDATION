@@ -7,10 +7,10 @@ define('ADMIN_ENV', getenv('ADMIN_ENV') ?: 'local');
 
 // Database Configuration (shared with website)
 if (ADMIN_ENV === 'local') {
-    define('DB_HOST', 'localhost');
-    define('DB_NAME', 'karma_ngo');
-    define('DB_USER', 'root');
-    define('DB_PASS', '');
+    define('DB_HOST', 'sql110.infinityfree.com');
+    define('DB_NAME', 'if0_42364848_karma');
+    define('DB_USER', 'ifo_42364848');
+    define('DB_PASS', 'ChangeMeNow2025');
 } else {
     // Production credentials - Render.com environment variables
     define('DB_HOST', getenv('DB_HOST') ?: 'localhost');
