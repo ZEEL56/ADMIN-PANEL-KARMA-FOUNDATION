@@ -3,7 +3,11 @@
     "description": "Admin panel for Karma Foundation website",
     "type": "project",
     "require": {
-        "php": ">=8.0"
+        "php": ">=8.2",
+        "ext-pdo": "*",
+        "ext-pdo_mysql": "*",
+        "ext-pdo_pgsql": "*",
+        "ext-fileinfo": "*"
     },
     "autoload": {
         "psr-4": {

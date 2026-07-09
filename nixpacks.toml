@@ -1,0 +1,6 @@
+# Install PDO drivers via composer.json; raise PHP upload limits for image uploads.
+
+[phases.build]
+cmds = [
+  "PHP_INI=$(php --ini | grep 'Loaded Configuration File' | awk '{print $5}') && printf '\\nupload_max_filesize = 10M\\npost_max_size = 10M\\n' >> \"$PHP_INI\""
+]
